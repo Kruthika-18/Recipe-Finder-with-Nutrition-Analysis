@@ -163,6 +163,3 @@ The output will be in `dist/SmartRecipeFinder` (macOS/Linux) or `dist/SmartRecip
 
 ---
 
-## License
-
-MIT — see `LICENSE` for details.
