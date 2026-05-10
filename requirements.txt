@@ -1,0 +1,10 @@
+# Smart Recipe Finder — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+requests==2.31.0
+pandas==2.2.2
+matplotlib==3.8.4
+ Pillow==10.3.0
+
+# Development / packaging (not required to run the app)
+pyinstaller==6.6.0

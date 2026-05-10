@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Rustic Pasta with Chunky Vegetables",
+    "image": "https://img.spoonacular.com/recipes/1096282-556x370.jpg",
+    "ingredients": [
+      "1 medium zucchini, cut into chunks",
+      "2 carrots, peeled and cut into chunks",
+      "1 small red onion, cut into 1/8th",
+      "8 ounces cremini mushrooms, halved",
+      "12 ounces asparagus spears, ends trimmed and cut into 1-inch pieces",
+      "1/3 cup extra virgin olive oil",
+      "1 tablespoon balsamic vinegar",
+      "1 teaspoon fresh lemon juice",
+      "1 teaspoon fresh minced thyme",
+      "1 tablespoon fresh minced rosemary",
+      "¼ teaspoon salt",
+      "¼ teaspoon freshly ground black pepper",
+      "2 tablespoons extra virgin olive oil",
+      "2 shallots, minced",
+      "3 tablespoons minced ginger",
+      "4 cloves garlic, minced",
+      "2 28-ounce cans crushed tomatoes",
+      "¼ teaspoon saffron threads",
+      "3 tablespoons mascarpone cheese",
+      "12 ounce box whole wheat penne"
+    ],
+    "steps": [
+      "1. Heat oven to 40",
+      "2. Place vegetables pieces in large bowl.In a small bowl, whisk olive oil, herbs, salt, pepper, vinegar, and lemon juice.",
+      "3. Pour the liquid mixture over the vegetables and coat using tongs.",
+      "4. Place on baking sheet and set in the oven for about 30-40 minutes, until the vegetables have cooked through.Set aside",
+      "5. Heat olive oil in a large pot over medium heat.",
+      "6. Add shallots and ginger and saut until the shallots are soft (about 3 minutes).Meanwhile, bring a large pot of salted water to boil and cook pasta according to package directions.",
+      "7. Add garlic and saut until fragrant, about 1 minute.  Stir in the tomatoes and saffron threads.Simmer for 20 minutes, until the flavors come together.Stir in mascarpone cheese.",
+      "8. Add all the vegetables, herbs, and liquid left on the baking sheet to the sauce and heat.Adjust salt and pepper to taste.Toss the cooked pasta with the sauce."
+    ],
+    "nutrition": {
+      "calories": 766.0,
+      "protein": 0.0,
+      "fat": 0.0,
+      "carbs": 0.0
+    },
+    "sourceUrl": "https://www.foodista.com/recipe/KZ73Y5YM/rustic-pasta-with-chunky-vegetables",
+    "readyInMinutes": 75,
+    "servings": 4
+  },
+  {
+    "title": "Italian Tuna Pasta",
+    "image": "https://img.spoonacular.com/recipes/648279-556x370.jpg",
+    "ingredients": [
+      "2 fresh chillies",
+      "1 tablespoon minced garlic",
+      "Ground black pepper",
+      "2 lemons, juiced",
+      "1/2 cup of chopped parsley leaves",
+      "250 grams of pasta shells (cook pasta according to packet's instructions)",
+      "1 red pepper",
+      "400 grams of tuna, drained and flaked"
+    ],
+    "steps": [
+      "1. Once pasta is cooked, drain and leave to cool for a minute.",
+      "2. Place small skillet on medium fire, drizzle olive oil, add in red pepper and stir-fry for 1-2 minutes. Put aside.Toss pasta shells, red pepper, tuna, parsley, garlic, chillies and lemon juice. Season with ground black pepper to taste, spoon into serving bowls."
+    ],
+    "nutrition": {
+      "calories": 463.0,
+      "protein": 0.0,
+      "fat": 0.0,
+      "carbs": 0.0
+    },
+    "sourceUrl": "https://www.foodista.com/recipe/4QNQXMDZ/italian-tuna-pasta",
+    "readyInMinutes": 20,
+    "servings": 3
+  }
+]
